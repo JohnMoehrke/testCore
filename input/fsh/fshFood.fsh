@@ -87,7 +87,7 @@ Example from a mock labReportTO
 * status = #final
 * category[LaboratorySlice] = http://terminology.hl7.org/CodeSystem/v2-0074#LAB
 * code.text = "LR MICROBIOLOGY REPORT"
-* code = LOINC#79381-0
+* code = http://loinc.org#79381-0
 * subject = Reference(Patient/ex-patient)
 * effectiveDateTime = 1995-08-03T14:49:00Z
 * issued = 1995-08-03T14:49:00Z
